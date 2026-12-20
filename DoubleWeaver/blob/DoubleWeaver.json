@@ -51,5 +51,31 @@
         "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest2.zip",
         "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest2.zip",
         "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest2.zip"
+        },
+        {
+        "Author": "Tynia",
+        "Name": "Navex Load Limiter",
+        "InternalName": "NavexLoadLimiter",
+        "AssemblyVersion": "1.0.0.0",
+        "Description": "监控 Navex 的地图构建进程 Navex.Worker，限制其可用的逻辑处理器数量并降低优先级，避免构建时拉满全部核心。",
+        "ApplicableVersion": "any",
+        "Tags": [
+            "navex",
+            "cpu",
+			"limiter"
+        ],
+        "DalamudApiLevel": 15,
+        "LoadRequiredState": 0,
+        "LoadSync": false,
+        "LoadPriority": 0,
+        "Punchline": "限制 Navex 地图构建进程的 CPU 占用",
+        "AcceptsFeedback": true,
+        "IsHide": "False",
+        "IsTestingExclusive": "False",
+        "DownloadCount": 0,
+        "LastUpdate": "1673833893",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest4.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest4.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/zhouhuichen741/DoubleWeaver/master/DoubleWeaver/blob/latest4.zip"
         }
 ]
