@@ -30,7 +30,7 @@
         "Author": "Tynia",
         "Name": "OptiScaler Switcher",
         "InternalName": "OptiScalerSwitcher",
-        "AssemblyVersion": "1.0.1.1",
+        "AssemblyVersion": "1.0.1.2",
         "Description": "可以在游戏中使用 OptiScaler 实时切换 DLSS 档位，控制帧生成，并给游戏增加后处理AO.",
         "ApplicableVersion": "any",
         "Tags": [
