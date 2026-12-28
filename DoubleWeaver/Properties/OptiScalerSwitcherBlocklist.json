@@ -1,0 +1,30 @@
+{
+  "fxMaskBlocked": [
+    { "hash": "03B48B0A", "note": "身位提示" },
+    { "hash": "B0145F78", "note": "目标圈" },
+    { "hash": "04B48C9D", "note": "施法" },
+    { "hash": "CDEB4955", "note": "施法" },
+    { "hash": "615ABB45", "note": "施法" },
+    { "hash": "EBD68167", "note": "技能范围提示" },
+    { "hash": "3AC92155", "note": "头发" },
+    { "hash": "F192C932", "note": "胡子" },
+    { "hash": "712CED05", "note": "尾巴" },
+    { "hash": "32748EFB", "note": "羽毛" },
+    { "hash": "F0305DC2", "note": "玻璃" },
+    { "hash": "2346026D", "note": "缪·缪咻" }
+  ],
+  "shaderMasked": [
+    { "hash": "3AC92155", "note": "头发" },
+    { "hash": "F192C932", "note": "胡子" },
+    { "hash": "712CED05", "note": "尾巴" },
+    { "hash": "32748EFB", "note": "羽毛" },
+    { "hash": "578B88D9", "note": "玻璃" },
+    { "hash": "756E8C28", "note": "水面" },
+    { "hash": "630ABB8B", "note": "水面" },
+    { "hash": "8A09596B", "note": "尘封秘岩海岸" },
+    { "hash": "8A16255E", "note": "尘封秘岩海岸" },
+    { "hash": "1C739698", "note": "草" },
+    { "hash": "2346026D", "note": "缪·缪咻" },
+    { "hash": "0B00D292", "note": "缪·缪咻" }
+  ]
+}
